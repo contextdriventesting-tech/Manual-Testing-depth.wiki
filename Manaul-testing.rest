@@ -1,0 +1,12 @@
+End-to-End Testing means checking if an entire application works correctly from beginning to end — just like a real user would use it.
+
+Example:
+Imagine you're testing an online shopping app:
+
+A user logs in.
+Searches for a product.
+Adds it to the cart.
+Makes a payment.
+Gets a confirmation.
+
+In End-to-End Testing, you manually test all these steps to make sure everything works smoothly together
